@@ -1,0 +1,9 @@
+{
+  "name": "dr-platform",
+  "version": "1.0.0",
+  "description": "Global Academic Services Platform",
+  "scripts": {
+    "start": "vercel dev"
+  },
+  "license": "MIT"
+}

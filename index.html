@@ -1,0 +1,2416 @@
+﻿<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پلتفرم جهانی خدمات علمی و دانشگاهی | Global Academic Services Platform</title>
+    <meta name="description" content="بهترین پلتفرم جهانی برای انجام پروژه‌های علمی، دانشگاهی، تحلیل آماری و خدمات تحقیقاتی با کیفیت بالا">
+    <meta name="keywords" content="پروژه علمی، تحلیل آماری، پایان نامه، مقاله علمی، تحقیق دانشگاهی، SPSS، R، Python، academic research">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+        
+        .font-persian { font-family: 'Vazirmatn', sans-serif; }
+        .font-arabic { font-family: 'Amiri', serif; }
+        .font-english { font-family: 'Inter', sans-serif; }
+        
+        .luxury-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #f5576c 75%, #4facfe 100%);
+            background-size: 400% 400%;
+            animation: gradientShift 8s ease infinite;
+        }
+        
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .glass-luxury {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 25px 45px rgba(0, 0, 0, 0.1);
+        }
+        
+        .card-luxury {
+            background: linear-gradient(145deg, #ffffff, #f8fafc);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(255, 255, 255, 0.05);
+            border-radius: 24px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        
+        .card-luxury:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 40px 80px rgba(0, 0, 0, 0.15), 0 0 0 1px rgba(255, 255, 255, 0.1);
+        }
+        
+        .btn-luxury {
+            background: linear-gradient(135deg, #FF6B6B, #4ECDC4, #45B7D1, #96CEB4, #FFEAA7);
+            background-size: 300% 300%;
+            animation: gradientShift 3s ease infinite;
+            border: none;
+            border-radius: 50px;
+            padding: 12px 30px;
+            color: white;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(255, 107, 107, 0.4);
+        }
+        
+        .btn-luxury:hover {
+            transform: translateY(-2px) scale(1.05);
+            box-shadow: 0 15px 40px rgba(255, 107, 107, 0.6);
+        }
+        
+        .floating {
+            animation: floating 6s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            33% { transform: translateY(-20px) rotate(2deg); }
+            66% { transform: translateY(-10px) rotate(-2deg); }
+        }
+        
+        .pulse-glow {
+            animation: pulse-glow 3s infinite;
+        }
+        
+        @keyframes pulse-glow {
+            0%, 100% { 
+                box-shadow: 0 0 20px rgba(102, 126, 234, 0.5);
+                transform: scale(1);
+            }
+            50% { 
+                box-shadow: 0 0 40px rgba(102, 126, 234, 0.8);
+                transform: scale(1.05);
+            }
+        }
+        
+        .rtl { direction: rtl; }
+        .ltr { direction: ltr; }
+        .hidden { display: none; }
+        
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(10px);
+        }
+        
+        .modal-content {
+            background: linear-gradient(145deg, #ffffff, #f8fafc);
+            margin: 5% auto;
+            padding: 30px;
+            border-radius: 24px;
+            width: 90%;
+            max-width: 800px;
+            max-height: 80vh;
+            overflow-y: auto;
+            box-shadow: 0 50px 100px rgba(0, 0, 0, 0.3);
+            animation: modalSlideIn 0.4s ease-out;
+        }
+        
+        @keyframes modalSlideIn {
+            from { opacity: 0; transform: translateY(-50px) scale(0.9); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+        
+        .close:hover { color: #667eea; }
+        
+        .service-icon {
+            width: 160px;
+            height: 160px;
+            margin: 0 auto 20px;
+            padding: 20px;
+            border-radius: 20px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .lang-selector {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            z-index: 100;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 50px;
+            padding: 8px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .lang-btn {
+            padding: 8px 16px;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+            background: transparent;
+        }
+        
+        .lang-btn.active {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+        }
+        
+        .contact-floating {
+            position: fixed;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 100;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .contact-btn {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .contact-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+        
+        .whatsapp { background: linear-gradient(135deg, #25D366, #128C7E); }
+        .telegram { background: linear-gradient(135deg, #0088cc, #005577); }
+        .eitaa { background: linear-gradient(135deg, #7B68EE, #483D8B); }
+        
+        .hero-section {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #f5576c 75%, #4facfe 100%);
+            background-size: 400% 400%;
+            animation: gradientShift 8s ease infinite;
+        }
+        
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.3);
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+        
+        @media (max-width: 768px) {
+            .services-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .contact-floating {
+                left: 10px;
+                gap: 10px;
+            }
+            .contact-btn {
+                width: 50px;
+                height: 50px;
+                font-size: 20px;
+            }
+            .lang-selector {
+                top: 10px;
+                right: 10px;
+            }
+        }
+    </style>
+</head>
+<body class="font-persian bg-gray-50">
+    <!-- Language Selector -->
+    <div class="lang-selector">
+        <button onclick="switchLanguage('fa')" class="lang-btn active" data-lang="fa">FA</button>
+        <button onclick="switchLanguage('ar')" class="lang-btn" data-lang="ar">AR</button>
+        <button onclick="switchLanguage('en')" class="lang-btn" data-lang="en">EN</button>
+    </div>
+
+    <!-- Contact Buttons -->
+    <div class="contact-floating">
+        <a href="https://wa.me/989124067596" target="_blank" class="contact-btn whatsapp pulse-glow">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="https://t.me/+989124067596" target="_blank" class="contact-btn telegram pulse-glow">
+            <i class="fab fa-telegram"></i>
+        </a>
+        <a href="https://eitaa.com/+989124067596" target="_blank" class="contact-btn eitaa pulse-glow">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <circle cx="12" cy="12" r="10" fill="#FF6B35"/>
+                <path d="M8 8h8v8H8z" fill="white"/>
+                <circle cx="12" cy="12" r="2" fill="#FF6B35"/>
+            </svg>
+        </a>
+    </div>
+
+    <!-- Persian Content -->
+    <div id="fa-content" class="lang-content rtl">
+        <!-- Header -->
+        <header class="glass-luxury text-white py-6 fixed w-full top-0 z-50">
+            <nav class="container mx-auto px-6 flex justify-between items-center">
+                <div class="flex items-center space-x-4 space-x-reverse">
+                    <div class="w-12 h-12 luxury-gradient rounded-full flex items-center justify-center floating">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h1 class="text-2xl font-bold bg-gradient-to-r from-white to-yellow-200 bg-clip-text text-transparent">موسسه دکتر دیدگر</h1>
+                </div>
+                <div class="hidden md:flex space-x-6 space-x-reverse">
+                    <a href="#services" class="hover:text-yellow-300 transition-colors font-semibold">خدمات</a>
+                    <a href="#about" class="hover:text-yellow-300 transition-colors font-semibold">درباره ما</a>
+                    <a href="#contact" class="hover:text-yellow-300 transition-colors font-semibold">تماس</a>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-bg"></div>
+            <div class="hero-overlay"></div>
+            <div class="container mx-auto px-6 text-center text-white relative z-10">
+                <div class="floating mb-8">
+                    <svg width="300" height="300" viewBox="0 0 300 300" class="mx-auto">
+                        <defs>
+                            <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#FFD700"/>
+                                <stop offset="25%" style="stop-color:#FFA500"/>
+                                <stop offset="50%" style="stop-color:#FF6347"/>
+                                <stop offset="75%" style="stop-color:#667eea"/>
+                                <stop offset="100%" style="stop-color:#764ba2"/>
+                            </linearGradient>
+                            <linearGradient id="capGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#1e3a8a"/>
+                                <stop offset="100%" style="stop-color:#3b82f6"/>
+                            </linearGradient>
+                        </defs>
+                        <!-- Background circle -->
+                        <circle cx="150" cy="150" r="140" fill="url(#heroGrad)" opacity="0.9"/>
+                        
+                        <!-- Graduation cap -->
+                        <ellipse cx="150" cy="120" rx="60" ry="15" fill="url(#capGrad)"/>
+                        <rect x="90" y="105" width="120" height="8" rx="4" fill="url(#capGrad)"/>
+                        
+                        <!-- Cap tassel -->
+                        <circle cx="210" cy="105" r="3" fill="#FFD700"/>
+                        <rect x="208" y="108" width="4" height="25" fill="#FFD700"/>
+                        <rect x="206" y="133" width="8" height="3" rx="1.5" fill="#FFD700"/>
+                        
+                        <!-- Books stack -->
+                        <rect x="70" y="160" width="50" height="8" rx="2" fill="#dc2626"/>
+                        <rect x="75" y="152" width="50" height="8" rx="2" fill="#059669"/>
+                        <rect x="80" y="144" width="50" height="8" rx="2" fill="#7c3aed"/>
+                        
+                        <!-- Diploma scroll -->
+                        <rect x="180" y="150" width="40" height="30" rx="5" fill="white" opacity="0.95"/>
+                        <circle cx="185" cy="165" r="2" fill="#dc2626"/>
+                        <rect x="190" y="158" width="25" height="2" rx="1" fill="#374151"/>
+                        <rect x="190" y="162" width="20" height="2" rx="1" fill="#374151"/>
+                        <rect x="190" y="166" width="25" height="2" rx="1" fill="#374151"/>
+                        <rect x="190" y="170" width="15" height="2" rx="1" fill="#374151"/>
+                        
+                        <!-- Research tools -->
+                        <circle cx="120" cy="200" r="15" fill="rgba(255,255,255,0.9)"/>
+                        <circle cx="120" cy="195" r="8" fill="none" stroke="#667eea" stroke-width="2"/>
+                        <rect x="125" y="205" width="15" height="3" rx="1.5" fill="#667eea" transform="rotate(45 132.5 206.5)"/>
+                        
+                        <!-- Academic symbols -->
+                        <polygon points="200,200 210,180 220,200 215,190 205,190" fill="#FFD700"/>
+                        <circle cx="210" cy="210" r="8" fill="rgba(255,255,255,0.9)"/>
+                        <text x="210" cy="215" text-anchor="middle" fill="#667eea" font-size="10" font-weight="bold">A+</text>
+                    </svg>
+                </div>
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-white via-yellow-200 to-white bg-clip-text text-transparent">
+                    موسسه دکتر دیدگر
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 opacity-90">
+                    ارائه‌دهنده خدمات تخصصی پروژه‌های علمی و دانشگاهی
+                </p>
+                <button onclick="document.getElementById('services').scrollIntoView({behavior: 'smooth'})" class="btn-luxury text-lg px-8 py-4">
+                    مشاهده خدمات
+                </button>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20 bg-gradient-to-br from-gray-50 to-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-gray-800 to-gray-600 bg-clip-text text-transparent">
+                        خدمات تخصصی ما
+                    </h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        ما بهترین و کاملترین خدمات علمی و دانشگاهی را با بالاترین کیفیت ارائه می‌دهیم
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Thesis Service -->
+                    <div class="card-luxury p-8 text-center">
+                        <div class="service-icon">
+                            <svg width="120" height="120" viewBox="0 0 60 60" fill="white">
+                                <defs>
+                                    <linearGradient id="thesisGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#667eea"/>
+                                        <stop offset="100%" style="stop-color:#764ba2"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- Graduation cap base -->
+                                <ellipse cx="30" cy="20" rx="22" ry="6" fill="url(#thesisGrad)"/>
+                                <rect x="8" y="14" width="44" height="4" rx="2" fill="url(#thesisGrad)"/>
+                                
+                                <!-- Tassel -->
+                                <circle cx="52" cy="14" r="2" fill="#FFD700"/>
+                                <rect x="51" y="16" width="2" height="12" fill="#FFD700"/>
+                                <rect x="49" y="28" width="6" height="2" rx="1" fill="#FFD700"/>
+                                
+                                <!-- Diploma scroll with ribbon -->
+                                <rect x="12" y="32" width="36" height="24" rx="4" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+                                <circle cx="16" cy="44" r="2" fill="#dc2626"/>
+                                <rect x="22" y="36" width="24" height="2" rx="1" fill="#374151"/>
+                                <rect x="22" y="40" width="20" height="2" rx="1" fill="#374151"/>
+                                <rect x="22" y="44" width="24" height="2" rx="1" fill="#374151"/>
+                                <rect x="22" y="48" width="16" height="2" rx="1" fill="#374151"/>
+                                
+                                <!-- Ribbon -->
+                                <rect x="20" y="30" width="20" height="4" rx="2" fill="#dc2626"/>
+                                <text x="30" cy="33" text-anchor="middle" fill="white" font-size="8" font-weight="bold">PhD</text>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">پایان‌نامه</h3>
+                        <p class="text-gray-600 mb-6">
+                            نگارش حرفه‌ای پایان‌نامه‌های کارشناسی، ارشد و دکتری با رعایت کامل استانداردهای علمی
+                        </p>
+                        <button onclick="openModal('thesis-modal')" class="btn-luxury">
+                            اطلاعات بیشتر
+                        </button>
+                    </div>
+
+                    <!-- Statistical Analysis Service -->
+                    <div class="card-luxury p-8 text-center">
+                        <div class="service-icon">
+                            <svg width="120" height="120" viewBox="0 0 60 60" fill="white">
+                                <defs>
+                                    <linearGradient id="statsGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#4F46E5"/>
+                                        <stop offset="50%" style="stop-color:#7C3AED"/>
+                                        <stop offset="100%" style="stop-color:#EC4899"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- Computer/Monitor frame -->
+                                <rect x="8" y="12" width="44" height="32" rx="4" fill="url(#statsGrad)" stroke="white" stroke-width="1"/>
+                                <rect x="12" y="16" width="36" height="24" rx="2" fill="#1e293b"/>
+                                
+                                <!-- Chart bars -->
+                                <rect x="16" y="32" width="4" height="6" rx="1" fill="#10b981"/>
+                                <rect x="22" y="28" width="4" height="10" rx="1" fill="#3b82f6"/>
+                                <rect x="28" y="24" width="4" height="14" rx="1" fill="#f59e0b"/>
+                                <rect x="34" y="20" width="4" height="18" rx="1" fill="#ef4444"/>
+                                <rect x="40" y="26" width="4" height="12" rx="1" fill="#8b5cf6"/>
+                                
+                                <!-- Trend line -->
+                                <path d="M18 34L24 30L30 26L36 22L42 28" stroke="#fbbf24" stroke-width="2" fill="none"/>
+                                <circle cx="18" cy="34" r="1.5" fill="#fbbf24"/>
+                                <circle cx="24" cy="30" r="1.5" fill="#fbbf24"/>
+                                <circle cx="30" cy="26" r="1.5" fill="#fbbf24"/>
+                                <circle cx="36" cy="22" r="1.5" fill="#fbbf24"/>
+                                <circle cx="42" cy="28" r="1.5" fill="#fbbf24"/>
+                                
+                                <!-- Monitor stand -->
+                                <rect x="26" y="44" width="8" height="4" rx="2" fill="url(#statsGrad)"/>
+                                <rect x="20" y="48" width="20" height="3" rx="1.5" fill="url(#statsGrad)"/>
+                                
+                                <!-- Statistical symbols -->
+                                <text x="14" cy="52" text-anchor="middle" fill="white" font-size="6" font-weight="bold">σ</text>
+                                <text x="46" cy="52" text-anchor="middle" fill="white" font-size="6" font-weight="bold">μ</text>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">تحلیل آماری</h3>
+                        <p class="text-gray-600 mb-6">
+                            تحلیل داده‌های پیچیده با استفاده از SPSS، R، Python و سایر نرم‌افزارهای تخصصی
+                        </p>
+                        <button onclick="openModal('stats-modal')" class="btn-luxury">
+                            اطلاعات بیشتر
+                        </button>
+                    </div>
+
+                    <!-- Scientific Articles Service -->
+                    <div class="card-luxury p-8 text-center">
+                        <div class="service-icon">
+                            <svg width="120" height="120" viewBox="0 0 60 60" fill="white">
+                                <defs>
+                                    <linearGradient id="articleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#059669"/>
+                                        <stop offset="100%" style="stop-color:#10b981"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- Document pages stack -->
+                                <rect x="12" y="8" width="32" height="44" rx="3" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+                                <rect x="16" y="4" width="32" height="44" rx="3" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+                                <rect x="20" y="0" width="32" height="44" rx="3" fill="url(#articleGrad)" stroke="white" stroke-width="1"/>
+                                
+                                <!-- Document content lines -->
+                                <rect x="24" y="8" width="20" height="2" rx="1" fill="white"/>
+                                <rect x="24" y="12" width="24" height="2" rx="1" fill="white"/>
+                                <rect x="24" y="16" width="22" height="2" rx="1" fill="white"/>
+                                <rect x="24" y="20" width="18" height="2" rx="1" fill="white"/>
+                                <rect x="24" y="24" width="24" height="2" rx="1" fill="white"/>
+                                <rect x="24" y="28" width="20" height="2" rx="1" fill="white"/>
+                                <rect x="24" y="32" width="16" height="2" rx="1" fill="white"/>
+                                
+                                <!-- Scientific symbols -->
+                                <circle cx="28" cy="38" r="2" fill="white"/>
+                                <text x="28" cy="40" text-anchor="middle" fill="#059669" font-size="8" font-weight="bold">∑</text>
+                                
+                                <circle cx="36" cy="38" r="2" fill="white"/>
+                                <text x="36" cy="40" text-anchor="middle" fill="#059669" font-size="8" font-weight="bold">∫</text>
+                                
+                                <circle cx="44" cy="38" r="2" fill="white"/>
+                                <text x="44" cy="40" text-anchor="middle" fill="#059669" font-size="8" font-weight="bold">α</text>
+                                
+                                <!-- Quality badge -->
+                                <circle cx="46" cy="10" r="6" fill="#fbbf24"/>
+                                <text x="46" cy="12" text-anchor="middle" fill="white" font-size="6" font-weight="bold">ISI</text>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">مقالات علمی</h3>
+                        <p class="text-gray-600 mb-6">
+                            نگارش مقالات ISI و علمی-پژوهشی با کیفیت بین‌المللی و قابلیت انتشار در مجلات معتبر
+                        </p>
+                        <button onclick="openModal('articles-modal')" class="btn-luxury">
+                            اطلاعات بیشتر
+                        </button>
+                    </div>
+
+                    <!-- Programming Service -->
+                    <div class="card-luxury p-8 text-center">
+                        <div class="service-icon">
+                            <svg width="120" height="120" viewBox="0 0 60 60" fill="white">
+                                <defs>
+                                    <linearGradient id="codeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#f59e0b"/>
+                                        <stop offset="100%" style="stop-color:#d97706"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- Laptop screen -->
+                                <rect x="6" y="8" width="48" height="32" rx="4" fill="url(#codeGrad)" stroke="white" stroke-width="1"/>
+                                <rect x="10" y="12" width="40" height="24" rx="2" fill="#0f172a"/>
+                                
+                                <!-- Code lines with syntax highlighting -->
+                                <rect x="12" y="16" width="8" height="2" rx="1" fill="#3b82f6"/>
+                                <rect x="22" y="16" width="12" height="2" rx="1" fill="#10b981"/>
+                                <rect x="36" y="16" width="6" height="2" rx="1" fill="#f59e0b"/>
+                                
+                                <rect x="12" y="20" width="6" height="2" rx="1" fill="#ef4444"/>
+                                <rect x="20" y="20" width="16" height="2" rx="1" fill="#8b5cf6"/>
+                                
+                                <rect x="12" y="24" width="10" height="2" rx="1" fill="#06b6d4"/>
+                                <rect x="24" y="24" width="8" height="2" rx="1" fill="#84cc16"/>
+                                <rect x="34" y="24" width="4" height="2" rx="1" fill="#f97316"/>
+                                
+                                <rect x="12" y="28" width="14" height="2" rx="1" fill="#ec4899"/>
+                                <rect x="28" y="28" width="10" height="2" rx="1" fill="#6366f1"/>
+                                
+                                <rect x="12" y="32" width="20" height="2" rx="1" fill="#22c55e"/>
+                                
+                                <!-- Laptop base -->
+                                <rect x="4" y="40" width="52" height="8" rx="4" fill="url(#codeGrad)"/>
+                                <rect x="26" y="42" width="8" height="4" rx="2" fill="#374151"/>
+                                
+                                <!-- Coding symbols -->
+                                <text x="14" cy="52" text-anchor="middle" fill="white" font-size="8" font-weight="bold">&lt;/&gt;</text>
+                                <text x="30" cy="52" text-anchor="middle" fill="white" font-size="8" font-weight="bold">{}</text>
+                                <text x="46" cy="52" text-anchor="middle" fill="white" font-size="8" font-weight="bold">[]</text>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">برنامه‌نویسی</h3>
+                        <p class="text-gray-600 mb-6">
+                            توسعه نرم‌افزارهای علمی و تحقیقاتی با Python، R، MATLAB و سایر زبان‌های برنامه‌نویسی
+                        </p>
+                        <button onclick="openModal('programming-modal')" class="btn-luxury">
+                            اطلاعات بیشتر
+                        </button>
+                    </div>
+
+                    <!-- Research Service -->
+                    <div class="card-luxury p-8 text-center">
+                        <div class="service-icon">
+                            <svg width="120" height="120" viewBox="0 0 60 60" fill="white">
+                                <defs>
+                                    <linearGradient id="researchGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#8b5cf6"/>
+                                        <stop offset="100%" style="stop-color:#7c3aed"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- Magnifying glass -->
+                                <circle cx="24" cy="24" r="14" fill="none" stroke="url(#researchGrad)" stroke-width="4"/>
+                                <circle cx="24" cy="24" r="10" fill="rgba(139, 92, 246, 0.2)"/>
+                                
+                                <!-- Handle -->
+                                <rect x="34" y="34" width="20" height="4" rx="2" fill="url(#researchGrad)" transform="rotate(45 44 36)"/>
+                                
+                                <!-- Data points inside magnifying glass -->
+                                <circle cx="20" cy="20" r="2" fill="#fbbf24"/>
+                                <circle cx="28" cy="18" r="2" fill="#10b981"/>
+                                <circle cx="26" cy="26" r="2" fill="#ef4444"/>
+                                <circle cx="18" cy="28" r="2" fill="#3b82f6"/>
+                                <circle cx="22" cy="30" r="2" fill="#f97316"/>
+                                
+                                <!-- Connection lines -->
+                                <path d="M20 20L28 18L26 26L18 28L22 30" stroke="white" stroke-width="1" fill="none" opacity="0.6"/>
+                                
+                                <!-- Chart elements -->
+                                <rect x="8" y="44" width="44" height="12" rx="3" fill="url(#researchGrad)" opacity="0.8"/>
+                                <rect x="12" y="50" width="6" height="4" rx="1" fill="white"/>
+                                <rect x="20" y="48" width="6" height="6" rx="1" fill="white"/>
+                                <rect x="28" y="46" width="6" height="8" rx="1" fill="white"/>
+                                <rect x="36" y="49" width="6" height="5" rx="1" fill="white"/>
+                                <rect x="44" y="47" width="6" height="7" rx="1" fill="white"/>
+                                
+                                <!-- Research symbols -->
+                                <text x="10" cy="8" text-anchor="middle" fill="white" font-size="8" font-weight="bold">📊</text>
+                                <text x="50" cy="8" text-anchor="middle" fill="white" font-size="8" font-weight="bold">📈</text>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">تحقیقات بازار</h3>
+                        <p class="text-gray-600 mb-6">
+                            طراحی و اجرای تحقیقات جامع بازار، نظرسنجی‌های علمی و مطالعات میدانی
+                        </p>
+                        <button onclick="openModal('research-modal')" class="btn-luxury">
+                            اطلاعات بیشتر
+                        </button>
+                    </div>
+
+                    <!-- Translation Service -->
+                    <div class="card-luxury p-8 text-center">
+                        <div class="service-icon">
+                            <svg width="120" height="120" viewBox="0 0 60 60" fill="white">
+                                <defs>
+                                    <linearGradient id="translateGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#06b6d4"/>
+                                        <stop offset="100%" style="stop-color:#0891b2"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- Globe -->
+                                <circle cx="30" cy="30" r="20" fill="url(#translateGrad)" stroke="white" stroke-width="2"/>
+                                
+                                <!-- Globe lines -->
+                                <ellipse cx="30" cy="30" rx="20" ry="8" fill="none" stroke="white" stroke-width="1.5" opacity="0.7"/>
+                                <ellipse cx="30" cy="30" rx="20" ry="14" fill="none" stroke="white" stroke-width="1.5" opacity="0.7"/>
+                                <line x1="10" y1="30" x2="50" y2="30" stroke="white" stroke-width="1.5" opacity="0.7"/>
+                                <line x1="30" y1="10" x2="30" y2="50" stroke="white" stroke-width="1.5" opacity="0.7"/>
+                                
+                                <!-- Language symbols -->
+                                <rect x="18" y="20" width="8" height="6" rx="2" fill="white" opacity="0.9"/>
+                                <text x="22" cy="24" text-anchor="middle" fill="#06b6d4" font-size="6" font-weight="bold">EN</text>
+                                
+                                <rect x="34" y="34" width="8" height="6" rx="2" fill="white" opacity="0.9"/>
+                                <text x="38" cy="38" text-anchor="middle" fill="#06b6d4" font-size="6" font-weight="bold">فا</text>
+                                
+                                <rect x="20" y="38" width="8" height="6" rx="2" fill="white" opacity="0.9"/>
+                                <text x="24" cy="42" text-anchor="middle" fill="#06b6d4" font-size="6" font-weight="bold">عر</text>
+                                
+                                <!-- Translation arrows -->
+                                <path d="M26 23L32 37" stroke="white" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+                                <path d="M32 23L26 37" stroke="white" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+                                
+                                <!-- Arrow marker -->
+                                <defs>
+                                    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+                                        <polygon points="0 0, 10 3.5, 0 7" fill="white"/>
+                                    </marker>
+                                </defs>
+                                
+                                <!-- Document corners -->
+                                <rect x="4" y="4" width="12" height="8" rx="2" fill="rgba(255,255,255,0.8)"/>
+                                <rect x="6" y="6" width="8" height="1" rx="0.5" fill="#06b6d4"/>
+                                <rect x="6" y="8" width="6" height="1" rx="0.5" fill="#06b6d4"/>
+                                
+                                <rect x="44" y="48" width="12" height="8" rx="2" fill="rgba(255,255,255,0.8)"/>
+                                <rect x="46" y="50" width="8" height="1" rx="0.5" fill="#06b6d4"/>
+                                <rect x="46" y="52" width="6" height="1" rx="0.5" fill="#06b6d4"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">ترجمه تخصصی</h3>
+                        <p class="text-gray-600 mb-6">
+                            ترجمه متون علمی و تخصصی به زبان‌های مختلف با حفظ دقت و اصالت محتوا
+                        </p>
+                        <button onclick="openModal('translation-modal')" class="btn-luxury">
+                            اطلاعات بیشتر
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 luxury-gradient">
+            <div class="container mx-auto px-6 text-white">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-4xl md:text-5xl font-bold mb-6">درباره ما</h2>
+                        <p class="text-xl mb-8 opacity-90">
+                            موسسه دکتر دیدگر با بیش از ۱۰ سال تجربه در زمینه انجام پروژه‌های علمی و دانشگاهی، با تیمی متشکل از اساتید و متخصصان برجسته، خدمات باکیفیت و تخصصی ارائه می‌دهد.
+                        </p>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-8 h-8 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-check text-white"></i>
+                                </div>
+                                <span class="text-lg">بیش از 10 سال تجربه موفق</span>
+                            </div>
+                            <div class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-8 h-8 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-check text-white"></i>
+                                </div>
+                                <span class="text-lg">تیم متخصص بین‌المللی</span>
+                            </div>
+                            <div class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-8 h-8 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-check text-white"></i>
+                                </div>
+                                <span class="text-lg">پشتیبانی 24 ساعته</span>
+                            </div>
+                            <div class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-8 h-8 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-check text-white"></i>
+                                </div>
+                                <span class="text-lg">تضمین کیفیت 100%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="floating">
+                        <svg width="400" height="300" viewBox="0 0 400 300" class="w-full h-auto">
+                            <defs>
+                                <linearGradient id="aboutGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#ffffff" stop-opacity="0.9"/>
+                                    <stop offset="100%" style="stop-color:#ffffff" stop-opacity="0.6"/>
+                                </linearGradient>
+                            </defs>
+                            <rect x="50" y="50" width="300" height="200" rx="20" fill="url(#aboutGrad)"/>
+                            <circle cx="120" cy="120" r="25" fill="rgba(102, 126, 234, 0.8)"/>
+                            <circle cx="200" cy="100" r="20" fill="rgba(118, 75, 162, 0.8)"/>
+                            <circle cx="280" cy="130" r="22" fill="rgba(240, 147, 251, 0.8)"/>
+                            <path d="M120 120L200 100L280 130" stroke="rgba(255,255,255,0.8)" stroke-width="4" fill="none"/>
+                            <rect x="70" y="180" width="260" height="40" rx="10" fill="rgba(255,255,255,0.3)"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-gray-900 text-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl md:text-5xl font-bold mb-8">تماس با ما</h2>
+                <p class="text-xl mb-12 opacity-90">
+                    آماده پاسخگویی و ارائه بهترین خدمات به شما هستیم
+                </p>
+                <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                    <a href="https://wa.me/989124067596" target="_blank" class="glass-luxury rounded-3xl p-8 hover:scale-105 transition-all duration-300 block">
+                        <i class="fab fa-whatsapp text-5xl mb-4 text-green-400"></i>
+                        <h3 class="text-2xl font-bold mb-2">واتساپ</h3>
+                        <p class="opacity-80">چت مستقیم و سریع</p>
+                    </a>
+                    <a href="https://t.me/+989124067596" target="_blank" class="glass-luxury rounded-3xl p-8 hover:scale-105 transition-all duration-300 block">
+                        <i class="fab fa-telegram text-5xl mb-4 text-blue-400"></i>
+                        <h3 class="text-2xl font-bold mb-2">تلگرام</h3>
+                        <p class="opacity-80">پیام‌رسانی امن</p>
+                    </a>
+                    <a href="https://eitaa.com/+989124067596" target="_blank" class="glass-luxury rounded-3xl p-8 hover:scale-105 transition-all duration-300 block">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="#FF6B35" class="mx-auto mb-4">
+                            <circle cx="12" cy="12" r="10" fill="#FF6B35"/>
+                            <path d="M8 8h8v8H8z" fill="white"/>
+                            <circle cx="12" cy="12" r="2" fill="#FF6B35"/>
+                        </svg>
+                        <h3 class="text-2xl font-bold mb-2">ایتا</h3>
+                        <p class="opacity-80">پیام‌رسان ملی</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Arabic Content -->
+    <div id="ar-content" class="lang-content rtl hidden font-arabic">
+        <!-- Header -->
+        <header class="glass-luxury text-white py-6 fixed w-full top-0 z-50">
+            <nav class="container mx-auto px-6 flex justify-between items-center">
+                <div class="flex items-center space-x-4 space-x-reverse">
+                    <div class="w-12 h-12 luxury-gradient rounded-full flex items-center justify-center floating">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h1 class="text-2xl font-bold bg-gradient-to-r from-white to-yellow-200 bg-clip-text text-transparent">مؤسسة الدكتور ديدگر</h1>
+                </div>
+                <div class="hidden md:flex space-x-6 space-x-reverse">
+                    <a href="#services" class="hover:text-yellow-300 transition-colors font-semibold">الخدمات</a>
+                    <a href="#about" class="hover:text-yellow-300 transition-colors font-semibold">من نحن</a>
+                    <a href="#contact" class="hover:text-yellow-300 transition-colors font-semibold">اتصل بنا</a>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-bg"></div>
+            <div class="hero-overlay"></div>
+            <div class="container mx-auto px-6 text-center text-white relative z-10">
+                <div class="floating mb-8">
+                    <svg width="300" height="300" viewBox="0 0 300 300" class="mx-auto">
+                        <defs>
+                            <linearGradient id="heroGradAr" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#FFD700"/>
+                                <stop offset="25%" style="stop-color:#FFA500"/>
+                                <stop offset="50%" style="stop-color:#FF6347"/>
+                                <stop offset="75%" style="stop-color:#667eea"/>
+                                <stop offset="100%" style="stop-color:#764ba2"/>
+                            </linearGradient>
+                            <linearGradient id="capGradAr" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#1e3a8a"/>
+                                <stop offset="100%" style="stop-color:#3b82f6"/>
+                            </linearGradient>
+                        </defs>
+                        <!-- Background circle -->
+                        <circle cx="150" cy="150" r="140" fill="url(#heroGradAr)" opacity="0.9"/>
+                        
+                        <!-- Graduation cap -->
+                        <ellipse cx="150" cy="120" rx="60" ry="15" fill="url(#capGradAr)"/>
+                        <rect x="90" y="105" width="120" height="8" rx="4" fill="url(#capGradAr)"/>
+                        
+                        <!-- Cap tassel -->
+                        <circle cx="210" cy="105" r="3" fill="#FFD700"/>
+                        <rect x="208" y="108" width="4" height="25" fill="#FFD700"/>
+                        <rect x="206" y="133" width="8" height="3" rx="1.5" fill="#FFD700"/>
+                        
+                        <!-- Books stack -->
+                        <rect x="70" y="160" width="50" height="8" rx="2" fill="#dc2626"/>
+                        <rect x="75" y="152" width="50" height="8" rx="2" fill="#059669"/>
+                        <rect x="80" y="144" width="50" height="8" rx="2" fill="#7c3aed"/>
+                        
+                        <!-- Diploma scroll -->
+                        <rect x="180" y="150" width="40" height="30" rx="5" fill="white" opacity="0.95"/>
+                        <circle cx="185" cy="165" r="2" fill="#dc2626"/>
+                        <rect x="190" y="158" width="25" height="2" rx="1" fill="#374151"/>
+                        <rect x="190" y="162" width="20" height="2" rx="1" fill="#374151"/>
+                        <rect x="190" y="166" width="25" height="2" rx="1" fill="#374151"/>
+                        <rect x="190" y="170" width="15" height="2" rx="1" fill="#374151"/>
+                        
+                        <!-- Research tools -->
+                        <circle cx="120" cy="200" r="15" fill="rgba(255,255,255,0.9)"/>
+                        <circle cx="120" cy="195" r="8" fill="none" stroke="#667eea" stroke-width="2"/>
+                        <rect x="125" y="205" width="15" height="3" rx="1.5" fill="#667eea" transform="rotate(45 132.5 206.5)"/>
+                        
+                        <!-- Academic symbols -->
+                        <polygon points="200,200 210,180 220,200 215,190 205,190" fill="#FFD700"/>
+                        <circle cx="210" cy="210" r="8" fill="rgba(255,255,255,0.9)"/>
+                        <text x="210" cy="215" text-anchor="middle" fill="#667eea" font-size="10" font-weight="bold">A+</text>
+                    </svg>
+                </div>
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-white via-yellow-200 to-white bg-clip-text text-transparent">
+                    مؤسسة الدكتور ديدگر
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 opacity-90">
+                    مقدمة الخدمات المتخصصة للمشاريع العلمية والأكاديمية
+                </p>
+                <button onclick="document.querySelector('#ar-content #services').scrollIntoView({behavior: 'smooth'})" class="btn-luxury text-lg px-8 py-4">
+                    عرض الخدمات
+                </button>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20 bg-gradient-to-br from-gray-50 to-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-gray-800 to-gray-600 bg-clip-text text-transparent">
+                        خدماتنا المتخصصة
+                    </h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        نقدم أفضل وأكمل الخدمات الأكاديمية والعلمية بأعلى جودة
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Thesis Service -->
+                    <div class="card-luxury p-8 text-center">
+                        <div class="service-icon">
+                            <svg width="120" height="120" viewBox="0 0 60 60" fill="white">
+                                <defs>
+                                    <linearGradient id="thesisGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#667eea"/>
+                                        <stop offset="100%" style="stop-color:#764ba2"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- Graduation cap base -->
+                                <ellipse cx="30" cy="20" rx="22" ry="6" fill="url(#thesisGrad)"/>
+                                <rect x="8" y="14" width="44" height="4" rx="2" fill="url(#thesisGrad)"/>
+                                
+                                <!-- Tassel -->
+                                <circle cx="52" cy="14" r="2" fill="#FFD700"/>
+                                <rect x="51" y="16" width="2" height="12" fill="#FFD700"/>
+                                <rect x="49" y="28" width="6" height="2" rx="1" fill="#FFD700"/>
+                                
+                                <!-- Diploma scroll with ribbon -->
+                                <rect x="12" y="32" width="36" height="24" rx="4" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+                                <circle cx="16" cy="44" r="2" fill="#dc2626"/>
+                                <rect x="22" y="36" width="24" height="2" rx="1" fill="#374151"/>
+                                <rect x="22" y="40" width="20" height="2" rx="1" fill="#374151"/>
+                                <rect x="22" y="44" width="24" height="2" rx="1" fill="#374151"/>
+                                <rect x="22" y="48" width="16" height="2" rx="1" fill="#374151"/>
+                                
+                                <!-- Ribbon -->
+                                <rect x="20" y="30" width="20" height="4" rx="2" fill="#dc2626"/>
+                                <text x="30" cy="33" text-anchor="middle" fill="white" font-size="8" font-weight="bold">PhD</text>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">الأطروحات</h3>
+                        <p class="text-gray-600 mb-6">
+                            كتابة احترافية لأطروحات البكالوريوس والماجستير والدكتوراه مع الالتزام الكامل بالمعايير العلمية
+                        </p>
+                        <button onclick="openModal('thesis-modal-ar')" class="btn-luxury">
+                            معلومات أكثر
+                        </button>
+                    </div>
+
+                    <!-- Statistical Analysis Service -->
+                    <div class="card-luxury p-8 text-center">
+                        <div class="service-icon">
+                            <svg width="120" height="120" viewBox="0 0 60 60" fill="white">
+                                <defs>
+                                    <linearGradient id="statsGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#4F46E5"/>
+                                        <stop offset="50%" style="stop-color:#7C3AED"/>
+                                        <stop offset="100%" style="stop-color:#EC4899"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- Computer/Monitor frame -->
+                                <rect x="8" y="12" width="44" height="32" rx="4" fill="url(#statsGrad)" stroke="white" stroke-width="1"/>
+                                <rect x="12" y="16" width="36" height="24" rx="2" fill="#1e293b"/>
+                                
+                                <!-- Chart bars -->
+                                <rect x="16" y="32" width="4" height="6" rx="1" fill="#10b981"/>
+                                <rect x="22" y="28" width="4" height="10" rx="1" fill="#3b82f6"/>
+                                <rect x="28" y="24" width="4" height="14" rx="1" fill="#f59e0b"/>
+                                <rect x="34" y="20" width="4" height="18" rx="1" fill="#ef4444"/>
+                                <rect x="40" y="26" width="4" height="12" rx="1" fill="#8b5cf6"/>
+                                
+                                <!-- Trend line -->
+                                <path d="M18 34L24 30L30 26L36 22L42 28" stroke="#fbbf24" stroke-width="2" fill="none"/>
+                                <circle cx="18" cy="34" r="1.5" fill="#fbbf24"/>
+                                <circle cx="24" cy="30" r="1.5" fill="#fbbf24"/>
+                                <circle cx="30" cy="26" r="1.5" fill="#fbbf24"/>
+                                <circle cx="36" cy="22" r="1.5" fill="#fbbf24"/>
+                                <circle cx="42" cy="28" r="1.5" fill="#fbbf24"/>
+                                
+                                <!-- Monitor stand -->
+                                <rect x="26" y="44" width="8" height="4" rx="2" fill="url(#statsGrad)"/>
+                                <rect x="20" y="48" width="20" height="3" rx="1.5" fill="url(#statsGrad)"/>
+                                
+                                <!-- Statistical symbols -->
+                                <text x="14" cy="52" text-anchor="middle" fill="white" font-size="6" font-weight="bold">σ</text>
+                                <text x="46" cy="52" text-anchor="middle" fill="white" font-size="6" font-weight="bold">μ</text>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">التحليل الإحصائي</h3>
+                        <p class="text-gray-600 mb-6">
+                            تحليل البيانات المعقدة باستخدام SPSS و R و Python وبرامج متخصصة أخرى
+                        </p>
+                        <button onclick="openModal('stats-modal-ar')" class="btn-luxury">
+                            معلومات أكثر
+                        </button>
+                    </div>
+
+                    <!-- Scientific Articles Service -->
+                    <div class="card-luxury p-8 text-center">
+                        <div class="service-icon">
+                            <svg width="120" height="120" viewBox="0 0 60 60" fill="white">
+                                <defs>
+                                    <linearGradient id="articleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#059669"/>
+                                        <stop offset="100%" style="stop-color:#10b981"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- Document pages stack -->
+                                <rect x="12" y="8" width="32" height="44" rx="3" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+                                <rect x="16" y="4" width="32" height="44" rx="3" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+                                <rect x="20" y="0" width="32" height="44" rx="3" fill="url(#articleGrad)" stroke="white" stroke-width="1"/>
+                                
+                                <!-- Document content lines -->
+                                <rect x="24" y="8" width="20" height="2" rx="1" fill="white"/>
+                                <rect x="24" y="12" width="24" height="2" rx="1" fill="white"/>
+                                <rect x="24" y="16" width="22" height="2" rx="1" fill="white"/>
+                                <rect x="24" y="20" width="18" height="2" rx="1" fill="white"/>
+                                <rect x="24" y="24" width="24" height="2" rx="1" fill="white"/>
+                                <rect x="24" y="28" width="20" height="2" rx="1" fill="white"/>
+                                <rect x="24" y="32" width="16" height="2" rx="1" fill="white"/>
+                                
+                                <!-- Scientific symbols -->
+                                <circle cx="28" cy="38" r="2" fill="white"/>
+                                <text x="28" cy="40" text-anchor="middle" fill="#059669" font-size="8" font-weight="bold">∑</text>
+                                
+                                <circle cx="36" cy="38" r="2" fill="white"/>
+                                <text x="36" cy="40" text-anchor="middle" fill="#059669" font-size="8" font-weight="bold">∫</text>
+                                
+                                <circle cx="44" cy="38" r="2" fill="white"/>
+                                <text x="44" cy="40" text-anchor="middle" fill="#059669" font-size="8" font-weight="bold">α</text>
+                                
+                                <!-- Quality badge -->
+                                <circle cx="46" cy="10" r="6" fill="#fbbf24"/>
+                                <text x="46" cy="12" text-anchor="middle" fill="white" font-size="6" font-weight="bold">ISI</text>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">المقالات العلمية</h3>
+                        <p class="text-gray-600 mb-6">
+                            كتابة مقالات ISI والبحثية العلمية بجودة دولية وقابلية النشر في المجلات المعتبرة
+                        </p>
+                        <button onclick="openModal('articles-modal-ar')" class="btn-luxury">
+                            معلومات أكثر
+                        </button>
+                    </div>
+
+                    <!-- Programming Service -->
+                    <div class="card-luxury p-8 text-center">
+                        <div class="service-icon">
+                            <svg width="120" height="120" viewBox="0 0 60 60" fill="white">
+                                <defs>
+                                    <linearGradient id="codeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#f59e0b"/>
+                                        <stop offset="100%" style="stop-color:#d97706"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- Laptop screen -->
+                                <rect x="6" y="8" width="48" height="32" rx="4" fill="url(#codeGrad)" stroke="white" stroke-width="1"/>
+                                <rect x="10" y="12" width="40" height="24" rx="2" fill="#0f172a"/>
+                                
+                                <!-- Code lines with syntax highlighting -->
+                                <rect x="12" y="16" width="8" height="2" rx="1" fill="#3b82f6"/>
+                                <rect x="22" y="16" width="12" height="2" rx="1" fill="#10b981"/>
+                                <rect x="36" y="16" width="6" height="2" rx="1" fill="#f59e0b"/>
+                                
+                                <rect x="12" y="20" width="6" height="2" rx="1" fill="#ef4444"/>
+                                <rect x="20" y="20" width="16" height="2" rx="1" fill="#8b5cf6"/>
+                                
+                                <rect x="12" y="24" width="10" height="2" rx="1" fill="#06b6d4"/>
+                                <rect x="24" y="24" width="8" height="2" rx="1" fill="#84cc16"/>
+                                <rect x="34" y="24" width="4" height="2" rx="1" fill="#f97316"/>
+                                
+                                <rect x="12" y="28" width="14" height="2" rx="1" fill="#ec4899"/>
+                                <rect x="28" y="28" width="10" height="2" rx="1" fill="#6366f1"/>
+                                
+                                <rect x="12" y="32" width="20" height="2" rx="1" fill="#22c55e"/>
+                                
+                                <!-- Laptop base -->
+                                <rect x="4" y="40" width="52" height="8" rx="4" fill="url(#codeGrad)"/>
+                                <rect x="26" y="42" width="8" height="4" rx="2" fill="#374151"/>
+                                
+                                <!-- Coding symbols -->
+                                <text x="14" cy="52" text-anchor="middle" fill="white" font-size="8" font-weight="bold">&lt;/&gt;</text>
+                                <text x="30" cy="52" text-anchor="middle" fill="white" font-size="8" font-weight="bold">{}</text>
+                                <text x="46" cy="52" text-anchor="middle" fill="white" font-size="8" font-weight="bold">[]</text>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">البرمجة</h3>
+                        <p class="text-gray-600 mb-6">
+                            تطوير البرامج العلمية والبحثية باستخدام Python و R و MATLAB ولغات برمجة أخرى
+                        </p>
+                        <button onclick="openModal('programming-modal-ar')" class="btn-luxury">
+                            معلومات أكثر
+                        </button>
+                    </div>
+
+                    <!-- Research Service -->
+                    <div class="card-luxury p-8 text-center">
+                        <div class="service-icon">
+                            <svg width="120" height="120" viewBox="0 0 60 60" fill="white">
+                                <defs>
+                                    <linearGradient id="researchGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#8b5cf6"/>
+                                        <stop offset="100%" style="stop-color:#7c3aed"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- Magnifying glass -->
+                                <circle cx="24" cy="24" r="14" fill="none" stroke="url(#researchGrad)" stroke-width="4"/>
+                                <circle cx="24" cy="24" r="10" fill="rgba(139, 92, 246, 0.2)"/>
+                                
+                                <!-- Handle -->
+                                <rect x="34" y="34" width="20" height="4" rx="2" fill="url(#researchGrad)" transform="rotate(45 44 36)"/>
+                                
+                                <!-- Data points inside magnifying glass -->
+                                <circle cx="20" cy="20" r="2" fill="#fbbf24"/>
+                                <circle cx="28" cy="18" r="2" fill="#10b981"/>
+                                <circle cx="26" cy="26" r="2" fill="#ef4444"/>
+                                <circle cx="18" cy="28" r="2" fill="#3b82f6"/>
+                                <circle cx="22" cy="30" r="2" fill="#f97316"/>
+                                
+                                <!-- Connection lines -->
+                                <path d="M20 20L28 18L26 26L18 28L22 30" stroke="white" stroke-width="1" fill="none" opacity="0.6"/>
+                                
+                                <!-- Chart elements -->
+                                <rect x="8" y="44" width="44" height="12" rx="3" fill="url(#researchGrad)" opacity="0.8"/>
+                                <rect x="12" y="50" width="6" height="4" rx="1" fill="white"/>
+                                <rect x="20" y="48" width="6" height="6" rx="1" fill="white"/>
+                                <rect x="28" y="46" width="6" height="8" rx="1" fill="white"/>
+                                <rect x="36" y="49" width="6" height="5" rx="1" fill="white"/>
+                                <rect x="44" y="47" width="6" height="7" rx="1" fill="white"/>
+                                
+                                <!-- Research symbols -->
+                                <text x="10" cy="8" text-anchor="middle" fill="white" font-size="8" font-weight="bold">📊</text>
+                                <text x="50" cy="8" text-anchor="middle" fill="white" font-size="8" font-weight="bold">📈</text>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">أبحاث السوق</h3>
+                        <p class="text-gray-600 mb-6">
+                            تصميم وتنفيذ أبحاث السوق الشاملة والاستطلاعات العلمية والدراسات الميدانية
+                        </p>
+                        <button onclick="openModal('research-modal-ar')" class="btn-luxury">
+                            معلومات أكثر
+                        </button>
+                    </div>
+
+                    <!-- Translation Service -->
+                    <div class="card-luxury p-8 text-center">
+                        <div class="service-icon">
+                            <svg width="120" height="120" viewBox="0 0 60 60" fill="white">
+                                <defs>
+                                    <linearGradient id="translateGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#06b6d4"/>
+                                        <stop offset="100%" style="stop-color:#0891b2"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- Globe -->
+                                <circle cx="30" cy="30" r="20" fill="url(#translateGrad)" stroke="white" stroke-width="2"/>
+                                
+                                <!-- Globe lines -->
+                                <ellipse cx="30" cy="30" rx="20" ry="8" fill="none" stroke="white" stroke-width="1.5" opacity="0.7"/>
+                                <ellipse cx="30" cy="30" rx="20" ry="14" fill="none" stroke="white" stroke-width="1.5" opacity="0.7"/>
+                                <line x1="10" y1="30" x2="50" y2="30" stroke="white" stroke-width="1.5" opacity="0.7"/>
+                                <line x1="30" y1="10" x2="30" y2="50" stroke="white" stroke-width="1.5" opacity="0.7"/>
+                                
+                                <!-- Language symbols -->
+                                <rect x="18" y="20" width="8" height="6" rx="2" fill="white" opacity="0.9"/>
+                                <text x="22" cy="24" text-anchor="middle" fill="#06b6d4" font-size="6" font-weight="bold">EN</text>
+                                
+                                <rect x="34" y="34" width="8" height="6" rx="2" fill="white" opacity="0.9"/>
+                                <text x="38" cy="38" text-anchor="middle" fill="#06b6d4" font-size="6" font-weight="bold">فا</text>
+                                
+                                <rect x="20" y="38" width="8" height="6" rx="2" fill="white" opacity="0.9"/>
+                                <text x="24" cy="42" text-anchor="middle" fill="#06b6d4" font-size="6" font-weight="bold">عر</text>
+                                
+                                <!-- Translation arrows -->
+                                <path d="M26 23L32 37" stroke="white" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+                                <path d="M32 23L26 37" stroke="white" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+                                
+                                <!-- Arrow marker -->
+                                <defs>
+                                    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+                                        <polygon points="0 0, 10 3.5, 0 7" fill="white"/>
+                                    </marker>
+                                </defs>
+                                
+                                <!-- Document corners -->
+                                <rect x="4" y="4" width="12" height="8" rx="2" fill="rgba(255,255,255,0.8)"/>
+                                <rect x="6" y="6" width="8" height="1" rx="0.5" fill="#06b6d4"/>
+                                <rect x="6" y="8" width="6" height="1" rx="0.5" fill="#06b6d4"/>
+                                
+                                <rect x="44" y="48" width="12" height="8" rx="2" fill="rgba(255,255,255,0.8)"/>
+                                <rect x="46" y="50" width="8" height="1" rx="0.5" fill="#06b6d4"/>
+                                <rect x="46" y="52" width="6" height="1" rx="0.5" fill="#06b6d4"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">الترجمة المتخصصة</h3>
+                        <p class="text-gray-600 mb-6">
+                            ترجمة النصوص العلمية والمتخصصة إلى لغات مختلفة مع الحفاظ على الدقة وأصالة المحتوى
+                        </p>
+                        <button onclick="openModal('translation-modal-ar')" class="btn-luxury">
+                            معلومات أكثر
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 luxury-gradient">
+            <div class="container mx-auto px-6 text-white">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-4xl md:text-5xl font-bold mb-6">من نحن</h2>
+                        <p class="text-xl mb-8 opacity-90">
+                            مؤسسة الدكتور ديدگر مع أكثر من ١٠ سنوات من الخبرة في مجال تنفيذ المشاريع العلمية والأكاديمية، مع فريق يتكون من أساتذة ومتخصصين بارزين، تقدم خدمات عالية الجودة ومتخصصة.
+                        </p>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-8 h-8 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-check text-white"></i>
+                                </div>
+                                <span class="text-lg">أكثر من 10 سنوات من الخبرة الناجحة</span>
+                            </div>
+                            <div class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-8 h-8 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-check text-white"></i>
+                                </div>
+                                <span class="text-lg">فريق متخصص دولي</span>
+                            </div>
+                            <div class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-8 h-8 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-check text-white"></i>
+                                </div>
+                                <span class="text-lg">دعم على مدار 24 ساعة</span>
+                            </div>
+                            <div class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-8 h-8 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-check text-white"></i>
+                                </div>
+                                <span class="text-lg">ضمان الجودة 100%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="floating">
+                        <svg width="400" height="300" viewBox="0 0 400 300" class="w-full h-auto">
+                            <defs>
+                                <linearGradient id="aboutGradAr" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#ffffff" stop-opacity="0.9"/>
+                                    <stop offset="100%" style="stop-color:#ffffff" stop-opacity="0.6"/>
+                                </linearGradient>
+                            </defs>
+                            <rect x="50" y="50" width="300" height="200" rx="20" fill="url(#aboutGradAr)"/>
+                            <circle cx="120" cy="120" r="25" fill="rgba(102, 126, 234, 0.8)"/>
+                            <circle cx="200" cy="100" r="20" fill="rgba(118, 75, 162, 0.8)"/>
+                            <circle cx="280" cy="130" r="22" fill="rgba(240, 147, 251, 0.8)"/>
+                            <path d="M120 120L200 100L280 130" stroke="rgba(255,255,255,0.8)" stroke-width="4" fill="none"/>
+                            <rect x="70" y="180" width="260" height="40" rx="10" fill="rgba(255,255,255,0.3)"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-gray-900 text-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl md:text-5xl font-bold mb-8">اتصل بنا</h2>
+                <p class="text-xl mb-12 opacity-90">
+                    نحن مستعدون للإجابة وتقديم أفضل الخدمات لكم
+                </p>
+                <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                    <a href="https://wa.me/989124067596" target="_blank" class="glass-luxury rounded-3xl p-8 hover:scale-105 transition-all duration-300 block">
+                        <i class="fab fa-whatsapp text-5xl mb-4 text-green-400"></i>
+                        <h3 class="text-2xl font-bold mb-2">واتساب</h3>
+                        <p class="opacity-80">محادثة مباشرة وسريعة</p>
+                    </a>
+                    <a href="https://t.me/+989124067596" target="_blank" class="glass-luxury rounded-3xl p-8 hover:scale-105 transition-all duration-300 block">
+                        <i class="fab fa-telegram text-5xl mb-4 text-blue-400"></i>
+                        <h3 class="text-2xl font-bold mb-2">تلغرام</h3>
+                        <p class="opacity-80">مراسلة آمنة</p>
+                    </a>
+                    <a href="https://eitaa.com/+989124067596" target="_blank" class="glass-luxury rounded-3xl p-8 hover:scale-105 transition-all duration-300 block">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="#FF6B35" class="mx-auto mb-4">
+                            <circle cx="12" cy="12" r="10" fill="#FF6B35"/>
+                            <path d="M8 8h8v8H8z" fill="white"/>
+                            <circle cx="12" cy="12" r="2" fill="#FF6B35"/>
+                        </svg>
+                        <h3 class="text-2xl font-bold mb-2">إيتا</h3>
+                        <p class="opacity-80">المراسل الوطني</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- English Content -->
+    <div id="en-content" class="lang-content ltr hidden font-english">
+        <!-- Header -->
+        <header class="glass-luxury text-white py-6 fixed w-full top-0 z-50">
+            <nav class="container mx-auto px-6 flex justify-between items-center">
+                <div class="flex items-center space-x-4">
+                    <div class="w-12 h-12 luxury-gradient rounded-full flex items-center justify-center floating">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </div>
+                    <h1 class="text-2xl font-bold bg-gradient-to-r from-white to-yellow-200 bg-clip-text text-transparent">Dr. Didgar Institute</h1>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#services" class="hover:text-yellow-300 transition-colors font-semibold">Services</a>
+                    <a href="#about" class="hover:text-yellow-300 transition-colors font-semibold">About</a>
+                    <a href="#contact" class="hover:text-yellow-300 transition-colors font-semibold">Contact</a>
+                </div>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-bg"></div>
+            <div class="hero-overlay"></div>
+            <div class="container mx-auto px-6 text-center text-white relative z-10">
+                <div class="floating mb-8">
+                    <svg width="300" height="300" viewBox="0 0 300 300" class="mx-auto">
+                        <defs>
+                            <linearGradient id="heroGradEn" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#FFD700"/>
+                                <stop offset="25%" style="stop-color:#FFA500"/>
+                                <stop offset="50%" style="stop-color:#FF6347"/>
+                                <stop offset="75%" style="stop-color:#667eea"/>
+                                <stop offset="100%" style="stop-color:#764ba2"/>
+                            </linearGradient>
+                            <linearGradient id="capGradEn" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#1e3a8a"/>
+                                <stop offset="100%" style="stop-color:#3b82f6"/>
+                            </linearGradient>
+                        </defs>
+                        <!-- Background circle -->
+                        <circle cx="150" cy="150" r="140" fill="url(#heroGradEn)" opacity="0.9"/>
+                        
+                        <!-- Graduation cap -->
+                        <ellipse cx="150" cy="120" rx="60" ry="15" fill="url(#capGradEn)"/>
+                        <rect x="90" y="105" width="120" height="8" rx="4" fill="url(#capGradEn)"/>
+                        
+                        <!-- Cap tassel -->
+                        <circle cx="210" cy="105" r="3" fill="#FFD700"/>
+                        <rect x="208" y="108" width="4" height="25" fill="#FFD700"/>
+                        <rect x="206" y="133" width="8" height="3" rx="1.5" fill="#FFD700"/>
+                        
+                        <!-- Books stack -->
+                        <rect x="70" y="160" width="50" height="8" rx="2" fill="#dc2626"/>
+                        <rect x="75" y="152" width="50" height="8" rx="2" fill="#059669"/>
+                        <rect x="80" y="144" width="50" height="8" rx="2" fill="#7c3aed"/>
+                        
+                        <!-- Diploma scroll -->
+                        <rect x="180" y="150" width="40" height="30" rx="5" fill="white" opacity="0.95"/>
+                        <circle cx="185" cy="165" r="2" fill="#dc2626"/>
+                        <rect x="190" y="158" width="25" height="2" rx="1" fill="#374151"/>
+                        <rect x="190" y="162" width="20" height="2" rx="1" fill="#374151"/>
+                        <rect x="190" y="166" width="25" height="2" rx="1" fill="#374151"/>
+                        <rect x="190" y="170" width="15" height="2" rx="1" fill="#374151"/>
+                        
+                        <!-- Research tools -->
+                        <circle cx="120" cy="200" r="15" fill="rgba(255,255,255,0.9)"/>
+                        <circle cx="120" cy="195" r="8" fill="none" stroke="#667eea" stroke-width="2"/>
+                        <rect x="125" y="205" width="15" height="3" rx="1.5" fill="#667eea" transform="rotate(45 132.5 206.5)"/>
+                        
+                        <!-- Academic symbols -->
+                        <polygon points="200,200 210,180 220,200 215,190 205,190" fill="#FFD700"/>
+                        <circle cx="210" cy="210" r="8" fill="rgba(255,255,255,0.9)"/>
+                        <text x="210" cy="215" text-anchor="middle" fill="#667eea" font-size="10" font-weight="bold">A+</text>
+                    </svg>
+                </div>
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-white via-yellow-200 to-white bg-clip-text text-transparent">
+                    Dr. Didgar Institute
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 opacity-90">
+                    Provider of Specialized Academic and Scientific Project Services
+                </p>
+                <button onclick="document.querySelector('#en-content #services').scrollIntoView({behavior: 'smooth'})" class="btn-luxury text-lg px-8 py-4">
+                    View Services
+                </button>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20 bg-gradient-to-br from-gray-50 to-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6 bg-gradient-to-r from-gray-800 to-gray-600 bg-clip-text text-transparent">
+                        Our Specialized Services
+                    </h2>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                        We provide the best and most comprehensive academic and scientific services with the highest quality
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Thesis Service -->
+                    <div class="card-luxury p-8 text-center">
+                        <div class="service-icon">
+                            <svg width="120" height="120" viewBox="0 0 60 60" fill="white">
+                                <defs>
+                                    <linearGradient id="thesisGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#667eea"/>
+                                        <stop offset="100%" style="stop-color:#764ba2"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- Graduation cap base -->
+                                <ellipse cx="30" cy="20" rx="22" ry="6" fill="url(#thesisGrad)"/>
+                                <rect x="8" y="14" width="44" height="4" rx="2" fill="url(#thesisGrad)"/>
+                                
+                                <!-- Tassel -->
+                                <circle cx="52" cy="14" r="2" fill="#FFD700"/>
+                                <rect x="51" y="16" width="2" height="12" fill="#FFD700"/>
+                                <rect x="49" y="28" width="6" height="2" rx="1" fill="#FFD700"/>
+                                
+                                <!-- Diploma scroll with ribbon -->
+                                <rect x="12" y="32" width="36" height="24" rx="4" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+                                <circle cx="16" cy="44" r="2" fill="#dc2626"/>
+                                <rect x="22" y="36" width="24" height="2" rx="1" fill="#374151"/>
+                                <rect x="22" y="40" width="20" height="2" rx="1" fill="#374151"/>
+                                <rect x="22" y="44" width="24" height="2" rx="1" fill="#374151"/>
+                                <rect x="22" y="48" width="16" height="2" rx="1" fill="#374151"/>
+                                
+                                <!-- Ribbon -->
+                                <rect x="20" y="30" width="20" height="4" rx="2" fill="#dc2626"/>
+                                <text x="30" cy="33" text-anchor="middle" fill="white" font-size="8" font-weight="bold">PhD</text>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">Thesis Writing</h3>
+                        <p class="text-gray-600 mb-6">
+                            Professional writing of bachelor's, master's and doctoral theses with full compliance to scientific standards
+                        </p>
+                        <button onclick="openModal('thesis-modal-en')" class="btn-luxury">
+                            Learn More
+                        </button>
+                    </div>
+
+                    <!-- Statistical Analysis Service -->
+                    <div class="card-luxury p-8 text-center">
+                        <div class="service-icon">
+                            <svg width="120" height="120" viewBox="0 0 60 60" fill="white">
+                                <defs>
+                                    <linearGradient id="statsGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#4F46E5"/>
+                                        <stop offset="50%" style="stop-color:#7C3AED"/>
+                                        <stop offset="100%" style="stop-color:#EC4899"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- Computer/Monitor frame -->
+                                <rect x="8" y="12" width="44" height="32" rx="4" fill="url(#statsGrad)" stroke="white" stroke-width="1"/>
+                                <rect x="12" y="16" width="36" height="24" rx="2" fill="#1e293b"/>
+                                
+                                <!-- Chart bars -->
+                                <rect x="16" y="32" width="4" height="6" rx="1" fill="#10b981"/>
+                                <rect x="22" y="28" width="4" height="10" rx="1" fill="#3b82f6"/>
+                                <rect x="28" y="24" width="4" height="14" rx="1" fill="#f59e0b"/>
+                                <rect x="34" y="20" width="4" height="18" rx="1" fill="#ef4444"/>
+                                <rect x="40" y="26" width="4" height="12" rx="1" fill="#8b5cf6"/>
+                                
+                                <!-- Trend line -->
+                                <path d="M18 34L24 30L30 26L36 22L42 28" stroke="#fbbf24" stroke-width="2" fill="none"/>
+                                <circle cx="18" cy="34" r="1.5" fill="#fbbf24"/>
+                                <circle cx="24" cy="30" r="1.5" fill="#fbbf24"/>
+                                <circle cx="30" cy="26" r="1.5" fill="#fbbf24"/>
+                                <circle cx="36" cy="22" r="1.5" fill="#fbbf24"/>
+                                <circle cx="42" cy="28" r="1.5" fill="#fbbf24"/>
+                                
+                                <!-- Monitor stand -->
+                                <rect x="26" y="44" width="8" height="4" rx="2" fill="url(#statsGrad)"/>
+                                <rect x="20" y="48" width="20" height="3" rx="1.5" fill="url(#statsGrad)"/>
+                                
+                                <!-- Statistical symbols -->
+                                <text x="14" cy="52" text-anchor="middle" fill="white" font-size="6" font-weight="bold">σ</text>
+                                <text x="46" cy="52" text-anchor="middle" fill="white" font-size="6" font-weight="bold">μ</text>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">Statistical Analysis</h3>
+                        <p class="text-gray-600 mb-6">
+                            Complex data analysis using SPSS, R, Python and other specialized software
+                        </p>
+                        <button onclick="openModal('stats-modal-en')" class="btn-luxury">
+                            Learn More
+                        </button>
+                    </div>
+
+                    <!-- Scientific Articles Service -->
+                    <div class="card-luxury p-8 text-center">
+                        <div class="service-icon">
+                            <svg width="120" height="120" viewBox="0 0 60 60" fill="white">
+                                <defs>
+                                    <linearGradient id="articleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#059669"/>
+                                        <stop offset="100%" style="stop-color:#10b981"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- Document pages stack -->
+                                <rect x="12" y="8" width="32" height="44" rx="3" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+                                <rect x="16" y="4" width="32" height="44" rx="3" fill="white" stroke="#e5e7eb" stroke-width="1"/>
+                                <rect x="20" y="0" width="32" height="44" rx="3" fill="url(#articleGrad)" stroke="white" stroke-width="1"/>
+                                
+                                <!-- Document content lines -->
+                                <rect x="24" y="8" width="20" height="2" rx="1" fill="white"/>
+                                <rect x="24" y="12" width="24" height="2" rx="1" fill="white"/>
+                                <rect x="24" y="16" width="22" height="2" rx="1" fill="white"/>
+                                <rect x="24" y="20" width="18" height="2" rx="1" fill="white"/>
+                                <rect x="24" y="24" width="24" height="2" rx="1" fill="white"/>
+                                <rect x="24" y="28" width="20" height="2" rx="1" fill="white"/>
+                                <rect x="24" y="32" width="16" height="2" rx="1" fill="white"/>
+                                
+                                <!-- Scientific symbols -->
+                                <circle cx="28" cy="38" r="2" fill="white"/>
+                                <text x="28" cy="40" text-anchor="middle" fill="#059669" font-size="8" font-weight="bold">∑</text>
+                                
+                                <circle cx="36" cy="38" r="2" fill="white"/>
+                                <text x="36" cy="40" text-anchor="middle" fill="#059669" font-size="8" font-weight="bold">∫</text>
+                                
+                                <circle cx="44" cy="38" r="2" fill="white"/>
+                                <text x="44" cy="40" text-anchor="middle" fill="#059669" font-size="8" font-weight="bold">α</text>
+                                
+                                <!-- Quality badge -->
+                                <circle cx="46" cy="10" r="6" fill="#fbbf24"/>
+                                <text x="46" cy="12" text-anchor="middle" fill="white" font-size="6" font-weight="bold">ISI</text>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">Scientific Articles</h3>
+                        <p class="text-gray-600 mb-6">
+                            Writing ISI and scientific research articles with international quality and publishability in reputable journals
+                        </p>
+                        <button onclick="openModal('articles-modal-en')" class="btn-luxury">
+                            Learn More
+                        </button>
+                    </div>
+
+                    <!-- Programming Service -->
+                    <div class="card-luxury p-8 text-center">
+                        <div class="service-icon">
+                            <svg width="120" height="120" viewBox="0 0 60 60" fill="white">
+                                <defs>
+                                    <linearGradient id="codeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#f59e0b"/>
+                                        <stop offset="100%" style="stop-color:#d97706"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- Laptop screen -->
+                                <rect x="6" y="8" width="48" height="32" rx="4" fill="url(#codeGrad)" stroke="white" stroke-width="1"/>
+                                <rect x="10" y="12" width="40" height="24" rx="2" fill="#0f172a"/>
+                                
+                                <!-- Code lines with syntax highlighting -->
+                                <rect x="12" y="16" width="8" height="2" rx="1" fill="#3b82f6"/>
+                                <rect x="22" y="16" width="12" height="2" rx="1" fill="#10b981"/>
+                                <rect x="36" y="16" width="6" height="2" rx="1" fill="#f59e0b"/>
+                                
+                                <rect x="12" y="20" width="6" height="2" rx="1" fill="#ef4444"/>
+                                <rect x="20" y="20" width="16" height="2" rx="1" fill="#8b5cf6"/>
+                                
+                                <rect x="12" y="24" width="10" height="2" rx="1" fill="#06b6d4"/>
+                                <rect x="24" y="24" width="8" height="2" rx="1" fill="#84cc16"/>
+                                <rect x="34" y="24" width="4" height="2" rx="1" fill="#f97316"/>
+                                
+                                <rect x="12" y="28" width="14" height="2" rx="1" fill="#ec4899"/>
+                                <rect x="28" y="28" width="10" height="2" rx="1" fill="#6366f1"/>
+                                
+                                <rect x="12" y="32" width="20" height="2" rx="1" fill="#22c55e"/>
+                                
+                                <!-- Laptop base -->
+                                <rect x="4" y="40" width="52" height="8" rx="4" fill="url(#codeGrad)"/>
+                                <rect x="26" y="42" width="8" height="4" rx="2" fill="#374151"/>
+                                
+                                <!-- Coding symbols -->
+                                <text x="14" cy="52" text-anchor="middle" fill="white" font-size="8" font-weight="bold">&lt;/&gt;</text>
+                                <text x="30" cy="52" text-anchor="middle" fill="white" font-size="8" font-weight="bold">{}</text>
+                                <text x="46" cy="52" text-anchor="middle" fill="white" font-size="8" font-weight="bold">[]</text>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">Programming</h3>
+                        <p class="text-gray-600 mb-6">
+                            Development of scientific and research software using Python, R, MATLAB and other programming languages
+                        </p>
+                        <button onclick="openModal('programming-modal-en')" class="btn-luxury">
+                            Learn More
+                        </button>
+                    </div>
+
+                    <!-- Research Service -->
+                    <div class="card-luxury p-8 text-center">
+                        <div class="service-icon">
+                            <svg width="120" height="120" viewBox="0 0 60 60" fill="white">
+                                <defs>
+                                    <linearGradient id="researchGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#8b5cf6"/>
+                                        <stop offset="100%" style="stop-color:#7c3aed"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- Magnifying glass -->
+                                <circle cx="24" cy="24" r="14" fill="none" stroke="url(#researchGrad)" stroke-width="4"/>
+                                <circle cx="24" cy="24" r="10" fill="rgba(139, 92, 246, 0.2)"/>
+                                
+                                <!-- Handle -->
+                                <rect x="34" y="34" width="20" height="4" rx="2" fill="url(#researchGrad)" transform="rotate(45 44 36)"/>
+                                
+                                <!-- Data points inside magnifying glass -->
+                                <circle cx="20" cy="20" r="2" fill="#fbbf24"/>
+                                <circle cx="28" cy="18" r="2" fill="#10b981"/>
+                                <circle cx="26" cy="26" r="2" fill="#ef4444"/>
+                                <circle cx="18" cy="28" r="2" fill="#3b82f6"/>
+                                <circle cx="22" cy="30" r="2" fill="#f97316"/>
+                                
+                                <!-- Connection lines -->
+                                <path d="M20 20L28 18L26 26L18 28L22 30" stroke="white" stroke-width="1" fill="none" opacity="0.6"/>
+                                
+                                <!-- Chart elements -->
+                                <rect x="8" y="44" width="44" height="12" rx="3" fill="url(#researchGrad)" opacity="0.8"/>
+                                <rect x="12" y="50" width="6" height="4" rx="1" fill="white"/>
+                                <rect x="20" y="48" width="6" height="6" rx="1" fill="white"/>
+                                <rect x="28" y="46" width="6" height="8" rx="1" fill="white"/>
+                                <rect x="36" y="49" width="6" height="5" rx="1" fill="white"/>
+                                <rect x="44" y="47" width="6" height="7" rx="1" fill="white"/>
+                                
+                                <!-- Research symbols -->
+                                <text x="10" cy="8" text-anchor="middle" fill="white" font-size="8" font-weight="bold">📊</text>
+                                <text x="50" cy="8" text-anchor="middle" fill="white" font-size="8" font-weight="bold">📈</text>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">Market Research</h3>
+                        <p class="text-gray-600 mb-6">
+                            Design and implementation of comprehensive market research, scientific surveys and field studies
+                        </p>
+                        <button onclick="openModal('research-modal-en')" class="btn-luxury">
+                            Learn More
+                        </button>
+                    </div>
+
+                    <!-- Translation Service -->
+                    <div class="card-luxury p-8 text-center">
+                        <div class="service-icon">
+                            <svg width="120" height="120" viewBox="0 0 60 60" fill="white">
+                                <defs>
+                                    <linearGradient id="translateGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#06b6d4"/>
+                                        <stop offset="100%" style="stop-color:#0891b2"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- Globe -->
+                                <circle cx="30" cy="30" r="20" fill="url(#translateGrad)" stroke="white" stroke-width="2"/>
+                                
+                                <!-- Globe lines -->
+                                <ellipse cx="30" cy="30" rx="20" ry="8" fill="none" stroke="white" stroke-width="1.5" opacity="0.7"/>
+                                <ellipse cx="30" cy="30" rx="20" ry="14" fill="none" stroke="white" stroke-width="1.5" opacity="0.7"/>
+                                <line x1="10" y1="30" x2="50" y2="30" stroke="white" stroke-width="1.5" opacity="0.7"/>
+                                <line x1="30" y1="10" x2="30" y2="50" stroke="white" stroke-width="1.5" opacity="0.7"/>
+                                
+                                <!-- Language symbols -->
+                                <rect x="18" y="20" width="8" height="6" rx="2" fill="white" opacity="0.9"/>
+                                <text x="22" cy="24" text-anchor="middle" fill="#06b6d4" font-size="6" font-weight="bold">EN</text>
+                                
+                                <rect x="34" y="34" width="8" height="6" rx="2" fill="white" opacity="0.9"/>
+                                <text x="38" cy="38" text-anchor="middle" fill="#06b6d4" font-size="6" font-weight="bold">فا</text>
+                                
+                                <rect x="20" y="38" width="8" height="6" rx="2" fill="white" opacity="0.9"/>
+                                <text x="24" cy="42" text-anchor="middle" fill="#06b6d4" font-size="6" font-weight="bold">عر</text>
+                                
+                                <!-- Translation arrows -->
+                                <path d="M26 23L32 37" stroke="white" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+                                <path d="M32 23L26 37" stroke="white" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+                                
+                                <!-- Arrow marker -->
+                                <defs>
+                                    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+                                        <polygon points="0 0, 10 3.5, 0 7" fill="white"/>
+                                    </marker>
+                                </defs>
+                                
+                                <!-- Document corners -->
+                                <rect x="4" y="4" width="12" height="8" rx="2" fill="rgba(255,255,255,0.8)"/>
+                                <rect x="6" y="6" width="8" height="1" rx="0.5" fill="#06b6d4"/>
+                                <rect x="6" y="8" width="6" height="1" rx="0.5" fill="#06b6d4"/>
+                                
+                                <rect x="44" y="48" width="12" height="8" rx="2" fill="rgba(255,255,255,0.8)"/>
+                                <rect x="46" y="50" width="8" height="1" rx="0.5" fill="#06b6d4"/>
+                                <rect x="46" y="52" width="6" height="1" rx="0.5" fill="#06b6d4"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">Specialized Translation</h3>
+                        <p class="text-gray-600 mb-6">
+                            Translation of scientific and specialized texts into different languages while maintaining accuracy and content authenticity
+                        </p>
+                        <button onclick="openModal('translation-modal-en')" class="btn-luxury">
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 luxury-gradient">
+            <div class="container mx-auto px-6 text-white">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-4xl md:text-5xl font-bold mb-6">About Us</h2>
+                        <p class="text-xl mb-8 opacity-90">
+                            We are the world's best and most trusted platform for providing academic and scientific services. With over a decade of experience and a team of the world's best specialists, we are ready to serve you.
+                        </p>
+                        <div class="space-y-4">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-8 h-8 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-check text-white"></i>
+                                </div>
+                                <span class="text-lg">Over 10 years of successful experience</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-8 h-8 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-check text-white"></i>
+                                </div>
+                                <span class="text-lg">International specialized team</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-8 h-8 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-check text-white"></i>
+                                </div>
+                                <span class="text-lg">24/7 support</span>
+                            </div>
+                            <div class="flex items-center space-x-3">
+                                <div class="w-8 h-8 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
+                                    <i class="fas fa-check text-white"></i>
+                                </div>
+                                <span class="text-lg">100% quality guarantee</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="floating">
+                        <svg width="400" height="300" viewBox="0 0 400 300" class="w-full h-auto">
+                            <defs>
+                                <linearGradient id="aboutGradEn" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#ffffff" stop-opacity="0.9"/>
+                                    <stop offset="100%" style="stop-color:#ffffff" stop-opacity="0.6"/>
+                                </linearGradient>
+                            </defs>
+                            <rect x="50" y="50" width="300" height="200" rx="20" fill="url(#aboutGradEn)"/>
+                            <circle cx="120" cy="120" r="25" fill="rgba(102, 126, 234, 0.8)"/>
+                            <circle cx="200" cy="100" r="20" fill="rgba(118, 75, 162, 0.8)"/>
+                            <circle cx="280" cy="130" r="22" fill="rgba(240, 147, 251, 0.8)"/>
+                            <path d="M120 120L200 100L280 130" stroke="rgba(255,255,255,0.8)" stroke-width="4" fill="none"/>
+                            <rect x="70" y="180" width="260" height="40" rx="10" fill="rgba(255,255,255,0.3)"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 bg-gray-900 text-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl md:text-5xl font-bold mb-8">Contact Us</h2>
+                <p class="text-xl mb-12 opacity-90">
+                    We are ready to answer and provide you with the best services
+                </p>
+                <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                    <a href="https://wa.me/989124067596" target="_blank" class="glass-luxury rounded-3xl p-8 hover:scale-105 transition-all duration-300 block">
+                        <i class="fab fa-whatsapp text-5xl mb-4 text-green-400"></i>
+                        <h3 class="text-2xl font-bold mb-2">WhatsApp</h3>
+                        <p class="opacity-80">Direct and fast chat</p>
+                    </a>
+                    <a href="https://t.me/+989124067596" target="_blank" class="glass-luxury rounded-3xl p-8 hover:scale-105 transition-all duration-300 block">
+                        <i class="fab fa-telegram text-5xl mb-4 text-blue-400"></i>
+                        <h3 class="text-2xl font-bold mb-2">Telegram</h3>
+                        <p class="opacity-80">Secure messaging</p>
+                    </a>
+                    <a href="https://eitaa.com/+989124067596" target="_blank" class="glass-luxury rounded-3xl p-8 hover:scale-105 transition-all duration-300 block">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="#FF6B35" class="mx-auto mb-4">
+                            <circle cx="12" cy="12" r="10" fill="#FF6B35"/>
+                            <path d="M8 8h8v8H8z" fill="white"/>
+                            <circle cx="12" cy="12" r="2" fill="#FF6B35"/>
+                        </svg>
+                        <h3 class="text-2xl font-bold mb-2">Eitaa</h3>
+                        <p class="opacity-80">National messenger</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Modals for Persian -->
+    <div id="thesis-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('thesis-modal')">&times;</span>
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">خدمات پایان‌نامه</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">انواع پایان‌نامه:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• پایان‌نامه کارشناسی</li>
+                        <li>• پایان‌نامه کارشناسی ارشد</li>
+                        <li>• رساله دکتری</li>
+                        <li>• پروپوزال تحقیق</li>
+                        <li>• طرح پژوهشی</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">ویژگی‌های خدمات:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• رعایت کامل استانداردهای علمی</li>
+                        <li>• استفاده از منابع معتبر</li>
+                        <li>• ویرایش و پروفریدینگ</li>
+                        <li>• تحلیل آماری داده‌ها</li>
+                        <li>• پشتیبانی تا دفاع</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-8">
+                <h3 class="text-xl font-bold mb-4">رشته‌های تحت پوشش:</h3>
+                <p class="text-gray-600">مهندسی، پزشکی، علوم انسانی، علوم پایه، اقتصاد، مدیریت، حقوق، روانشناسی، علوم اجتماعی و تمامی رشته‌های دانشگاهی</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="stats-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('stats-modal')">&times;</span>
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">خدمات تحلیل آماری</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">نرم‌افزارهای تخصصی:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• SPSS - تحلیل جامع داده‌ها</li>
+                        <li>• R Programming - مدل‌سازی پیشرفته</li>
+                        <li>• Python (Pandas, NumPy, SciPy)</li>
+                        <li>• SAS - تحلیل‌های پیچیده</li>
+                        <li>• STATA - اقتصادسنجی</li>
+                        <li>• MATLAB - محاسبات علمی</li>
+                        <li>• Minitab - کنترل کیفیت</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">انواع تحلیل:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• آمار توصیفی و استنباطی</li>
+                        <li>• تحلیل رگرسیون</li>
+                        <li>• تحلیل واریانس (ANOVA)</li>
+                        <li>• تحلیل عاملی</li>
+                        <li>• تحلیل خوشه‌ای</li>
+                        <li>• تحلیل سری زمانی</li>
+                        <li>• مدل‌سازی معادلات ساختاری</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="articles-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('articles-modal')">&times;</span>
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">خدمات مقالات علمی</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">انواع مقالات:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• مقالات ISI</li>
+                        <li>• مقالات علمی-پژوهشی</li>
+                        <li>• مقالات کنفرانس</li>
+                        <li>• مقالات مروری</li>
+                        <li>• گزارش‌های کوتاه</li>
+                        <li>• مطالعات موردی</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">خدمات شامل:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• نگارش کامل مقاله</li>
+                        <li>• ویرایش و بازنگری</li>
+                        <li>• ترجمه به زبان‌های مختلف</li>
+                        <li>• انتخاب مجله مناسب</li>
+                        <li>• پیگیری فرآیند انتشار</li>
+                        <li>• پاسخ به نظرات داوران</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="programming-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('programming-modal')">&times;</span>
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">خدمات برنامه‌نویسی</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">زبان‌های برنامه‌نویسی:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• Python - هوش مصنوعی و یادگیری ماشین</li>
+                        <li>• R - تحلیل آماری و داده‌کاوی</li>
+                        <li>• MATLAB - محاسبات علمی</li>
+                        <li>• Java - برنامه‌های کاربردی</li>
+                        <li>• C++ - سیستم‌های پرسرعت</li>
+                        <li>• JavaScript - توسعه وب</li>
+                        <li>• SQL - مدیریت پایگاه داده</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">حوزه‌های کاربرد:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• شبیه‌سازی علمی</li>
+                        <li>• تحلیل داده‌های بزرگ</li>
+                        <li>• سیستم‌های هوشمند</li>
+                        <li>• اتوماسیون فرآیندها</li>
+                        <li>• رابط‌های کاربری</li>
+                        <li>• سیستم‌های وب</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="research-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('research-modal')">&times;</span>
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">خدمات تحقیقات بازار</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">انواع تحقیقات:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• تحقیقات بازار</li>
+                        <li>• نظرسنجی‌های عمومی</li>
+                        <li>• مطالعات رفتار مصرف‌کننده</li>
+                        <li>• تحلیل رقابتی</li>
+                        <li>• مطالعات امکان‌سنجی</li>
+                        <li>• تحقیقات اجتماعی</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">روش‌های تحقیق:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• مصاحبه‌های عمقی</li>
+                        <li>• گروه‌های متمرکز</li>
+                        <li>• پرسشنامه‌های آنلاین</li>
+                        <li>• مشاهده میدانی</li>
+                        <li>• تحلیل داده‌های ثانویه</li>
+                        <li>• روش‌های ترکیبی</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="translation-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('translation-modal')">&times;</span>
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">خدمات ترجمه تخصصی</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">زبان‌های ترجمه:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• انگلیسی ⟷ فارسی</li>
+                        <li>• عربی ⟷ فارسی</li>
+                        <li>• فرانسه ⟷ فارسی</li>
+                        <li>• آلمانی ⟷ فارسی</li>
+                        <li>• ترکی ⟷ فارسی</li>
+                        <li>• روسی ⟷ فارسی</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">حوزه‌های تخصصی:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• متون علمی و تحقیقاتی</li>
+                        <li>• مقالات و کتب دانشگاهی</li>
+                        <li>• اسناد فنی و مهندسی</li>
+                        <li>• متون پزشکی</li>
+                        <li>• اسناد حقوقی</li>
+                        <li>• متون اقتصادی و مالی</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Arabic Modals -->
+    <div id="thesis-modal-ar" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('thesis-modal-ar')">&times;</span>
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">خدمات الأطروحات</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">أنواع الأطروحات:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• أطروحة البكالوريوس</li>
+                        <li>• أطروحة الماجستير</li>
+                        <li>• رسالة الدكتوراه</li>
+                        <li>• مقترح البحث</li>
+                        <li>• المشروع البحثي</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">مميزات الخدمات:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• الالتزام الكامل بالمعايير العلمية</li>
+                        <li>• استخدام المصادر الموثوقة</li>
+                        <li>• التحرير والمراجعة</li>
+                        <li>• التحليل الإحصائي للبيانات</li>
+                        <li>• الدعم حتى المناقشة</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="stats-modal-ar" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('stats-modal-ar')">&times;</span>
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">خدمات التحليل الإحصائي</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">البرامج المتخصصة:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• SPSS - التحليل الشامل للبيانات</li>
+                        <li>• R Programming - النمذجة المتقدمة</li>
+                        <li>• Python (Pandas, NumPy, SciPy)</li>
+                        <li>• SAS - التحليلات المعقدة</li>
+                        <li>• STATA - الاقتصاد القياسي</li>
+                        <li>• MATLAB - الحوسبة العلمية</li>
+                        <li>• Minitab - مراقبة الجودة</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">أنواع التحليل:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• الإحصاء الوصفي والاستنتاجي</li>
+                        <li>• تحليل الانحدار</li>
+                        <li>• تحليل التباين (ANOVA)</li>
+                        <li>• التحليل العاملي</li>
+                        <li>• التحليل العنقودي</li>
+                        <li>• تحليل السلاسل الزمنية</li>
+                        <li>• نمذجة المعادلات الهيكلية</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="articles-modal-ar" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('articles-modal-ar')">&times;</span>
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">خدمات المقالات العلمية</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">أنواع المقالات:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• مقالات ISI</li>
+                        <li>• المقالات العلمية البحثية</li>
+                        <li>• مقالات المؤتمرات</li>
+                        <li>• المقالات المراجعة</li>
+                        <li>• التقارير القصيرة</li>
+                        <li>• دراسات الحالة</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">الخدمات تشمل:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• كتابة المقال كاملاً</li>
+                        <li>• التحرير والمراجعة</li>
+                        <li>• الترجمة إلى لغات مختلفة</li>
+                        <li>• اختيار المجلة المناسبة</li>
+                        <li>• متابعة عملية النشر</li>
+                        <li>• الرد على تعليقات المحكمين</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="programming-modal-ar" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('programming-modal-ar')">&times;</span>
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">خدمات البرمجة</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">لغات البرمجة:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• Python - الذكاء الاصطناعي والتعلم الآلي</li>
+                        <li>• R - التحليل الإحصائي واستخراج البيانات</li>
+                        <li>• MATLAB - الحوسبة العلمية</li>
+                        <li>• Java - التطبيقات</li>
+                        <li>• C++ - الأنظمة عالية السرعة</li>
+                        <li>• JavaScript - تطوير الويب</li>
+                        <li>• SQL - إدارة قواعد البيانات</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">مجالات التطبيق:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• المحاكاة العلمية</li>
+                        <li>• تحليل البيانات الضخمة</li>
+                        <li>• الأنظمة الذكية</li>
+                        <li>• أتمتة العمليات</li>
+                        <li>• واجهات المستخدم</li>
+                        <li>• أنظمة الويب</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="research-modal-ar" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('research-modal-ar')">&times;</span>
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">خدمات أبحاث السوق</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">أنواع البحوث:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• أبحاث السوق</li>
+                        <li>• الاستطلاعات العامة</li>
+                        <li>• دراسات سلوك المستهلك</li>
+                        <li>• التحليل التنافسي</li>
+                        <li>• دراسات الجدوى</li>
+                        <li>• البحوث الاجتماعية</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">طرق البحث:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• المقابلات المتعمقة</li>
+                        <li>• المجموعات المركزة</li>
+                        <li>• الاستبيانات الإلكترونية</li>
+                        <li>• الملاحظة الميدانية</li>
+                        <li>• تحليل البيانات الثانوية</li>
+                        <li>• الطرق المختلطة</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="translation-modal-ar" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('translation-modal-ar')">&times;</span>
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">خدمات الترجمة المتخصصة</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">لغات الترجمة:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• الإنجليزية ⟷ العربية</li>
+                        <li>• الفارسية ⟷ العربية</li>
+                        <li>• الفرنسية ⟷ العربية</li>
+                        <li>• الألمانية ⟷ العربية</li>
+                        <li>• التركية ⟷ العربية</li>
+                        <li>• الروسية ⟷ العربية</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">المجالات المتخصصة:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• النصوص العلمية والبحثية</li>
+                        <li>• المقالات والكتب الأكاديمية</li>
+                        <li>• الوثائق الفنية والهندسية</li>
+                        <li>• النصوص الطبية</li>
+                        <li>• الوثائق القانونية</li>
+                        <li>• النصوص الاقتصادية والمالية</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- English Modals -->
+    <div id="thesis-modal-en" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('thesis-modal-en')">&times;</span>
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">Thesis Services</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Types of Thesis:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• Bachelor's Thesis</li>
+                        <li>• Master's Thesis</li>
+                        <li>• Doctoral Dissertation</li>
+                        <li>• Research Proposal</li>
+                        <li>• Research Project</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Service Features:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• Full compliance with scientific standards</li>
+                        <li>• Use of credible sources</li>
+                        <li>• Editing and proofreading</li>
+                        <li>• Statistical data analysis</li>
+                        <li>• Support until defense</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="stats-modal-en" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('stats-modal-en')">&times;</span>
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">Statistical Analysis Services</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Specialized Software:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• SPSS - Comprehensive data analysis</li>
+                        <li>• R Programming - Advanced modeling</li>
+                        <li>• Python (Pandas, NumPy, SciPy)</li>
+                        <li>• SAS - Complex analytics</li>
+                        <li>• STATA - Econometrics</li>
+                        <li>• MATLAB - Scientific computing</li>
+                        <li>• Minitab - Quality control</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Types of Analysis:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• Descriptive and inferential statistics</li>
+                        <li>• Regression analysis</li>
+                        <li>• Analysis of variance (ANOVA)</li>
+                        <li>• Factor analysis</li>
+                        <li>• Cluster analysis</li>
+                        <li>• Time series analysis</li>
+                        <li>• Structural equation modeling</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="articles-modal-en" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('articles-modal-en')">&times;</span>
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">Scientific Articles Services</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Types of Articles:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• ISI Articles</li>
+                        <li>• Scientific research articles</li>
+                        <li>• Conference papers</li>
+                        <li>• Review articles</li>
+                        <li>• Short reports</li>
+                        <li>• Case studies</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Services Include:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• Complete article writing</li>
+                        <li>• Editing and revision</li>
+                        <li>• Translation to different languages</li>
+                        <li>• Journal selection</li>
+                        <li>• Publication process follow-up</li>
+                        <li>• Response to reviewers' comments</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="programming-modal-en" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('programming-modal-en')">&times;</span>
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">Programming Services</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Programming Languages:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• Python - AI and Machine Learning</li>
+                        <li>• R - Statistical analysis and data mining</li>
+                        <li>• MATLAB - Scientific computing</li>
+                        <li>• Java - Applications</li>
+                        <li>• C++ - High-speed systems</li>
+                        <li>• JavaScript - Web development</li>
+                        <li>• SQL - Database management</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Application Areas:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• Scientific simulation</li>
+                        <li>• Big data analysis</li>
+                        <li>• Intelligent systems</li>
+                        <li>• Process automation</li>
+                        <li>• User interfaces</li>
+                        <li>• Web systems</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="research-modal-en" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('research-modal-en')">&times;</span>
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">Market Research Services</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Types of Research:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• Market research</li>
+                        <li>• Public surveys</li>
+                        <li>• Consumer behavior studies</li>
+                        <li>• Competitive analysis</li>
+                        <li>• Feasibility studies</li>
+                        <li>• Social research</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Research Methods:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• In-depth interviews</li>
+                        <li>• Focus groups</li>
+                        <li>• Online questionnaires</li>
+                        <li>• Field observation</li>
+                        <li>• Secondary data analysis</li>
+                        <li>• Mixed methods</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="translation-modal-en" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('translation-modal-en')">&times;</span>
+            <h2 class="text-3xl font-bold mb-6 text-gray-800">Specialized Translation Services</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Translation Languages:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• English ⟷ Persian</li>
+                        <li>• Arabic ⟷ English</li>
+                        <li>• French ⟷ English</li>
+                        <li>• German ⟷ English</li>
+                        <li>• Turkish ⟷ English</li>
+                        <li>• Russian ⟷ English</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Specialized Fields:</h3>
+                    <ul class="space-y-2 text-gray-600">
+                        <li>• Scientific and research texts</li>
+                        <li>• Academic articles and books</li>
+                        <li>• Technical and engineering documents</li>
+                        <li>• Medical texts</li>
+                        <li>• Legal documents</li>
+                        <li>• Economic and financial texts</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentLanguage = 'fa';
+        
+        function switchLanguage(lang) {
+            // Hide all language content
+            document.querySelectorAll('.lang-content').forEach(content => {
+                content.classList.add('hidden');
+            });
+            
+            // Show selected language content
+            document.getElementById(lang + '-content').classList.remove('hidden');
+            
+            // Update language buttons
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            document.querySelector(`[data-lang="${lang}"]`).classList.add('active');
+            
+            // Update document direction and font
+            const body = document.body;
+            const html = document.documentElement;
+            
+            if (lang === 'fa' || lang === 'ar') {
+                html.setAttribute('dir', 'rtl');
+                html.setAttribute('lang', lang);
+                body.className = lang === 'fa' ? 'font-persian bg-gray-50' : 'font-arabic bg-gray-50';
+            } else {
+                html.setAttribute('dir', 'ltr');
+                html.setAttribute('lang', 'en');
+                body.className = 'font-english bg-gray-50';
+            }
+            
+            currentLanguage = lang;
+        }
+        
+        function openModal(modalId) {
+            document.getElementById(modalId).style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function closeModal(modalId) {
+            document.getElementById(modalId).style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+        
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        }
+        
+        // Smooth scrolling for navigation links
+        document.addEventListener('click', function(e) {
+            if (e.target.matches('a[href^="#"]')) {
+                e.preventDefault();
+                const target = document.querySelector(e.target.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            }
+        });
+        
+        // Add scroll effect to header
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(102, 126, 234, 0.95)';
+            } else {
+                header.style.background = 'rgba(255, 255, 255, 0.15)';
+            }
+        });
+        
+        // Initialize with Persian language
+        switchLanguage('fa');
+        
+        // Add loading animation
+        window.addEventListener('load', function() {
+            document.body.style.opacity = '0';
+            setTimeout(() => {
+                document.body.style.transition = 'opacity 0.5s ease';
+                document.body.style.opacity = '1';
+            }, 100);
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'981334331517918f',t:'MTc1ODIyMzI2MC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
